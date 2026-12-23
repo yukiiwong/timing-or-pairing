@@ -1,0 +1,3 @@
+numpy>=1.26
+shapely>=2.0
+torch>=2.1        # only for the two generators (train, generate)

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# data, maps and results stay outside the repository
+*.npz
+*.pt
+*.osm
+*.csv
+/*.json
+/inD/
