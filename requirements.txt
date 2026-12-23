@@ -1,3 +1,4 @@
 numpy>=1.26
+numpy<2; sys_platform == "darwin" and platform_machine == "x86_64"   # the last PyTorch builds for Intel Macs need NumPy 1
 shapely>=2.0
 torch>=2.1        # only for the two generators (train, generate)
